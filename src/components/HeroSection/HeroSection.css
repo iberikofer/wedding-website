@@ -26,7 +26,7 @@
 
 .first__subtitle_overlay {
   font-family: 'Great Vibes', cursive;
-  font-size: clamp(48px, 48px + 32 * (100vw - 375px) / 1065, 80px);
+  font-size: clamp(48px, 7vw + 15px, 80px);
   position: absolute;
   top: 6%;
   left: 0;

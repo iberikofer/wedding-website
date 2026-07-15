@@ -19,6 +19,7 @@ export const weddingData = {
     label: 'Дата',
     dateString: '03.07.2026',
     countdownLabel: 'До весілля залишилось',
+    timeSinceLabel: 'Ми разом вже',
     targetDate: new Date('2026-07-03T11:30:00'),
   },
 
